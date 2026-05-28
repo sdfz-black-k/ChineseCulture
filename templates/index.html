@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>每日古典浅读</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- 侧边栏 -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h1 class="logo">每日古典</h1>
+                <p class="subtitle">浅读经典，日有所进</p>
+            </div>
+            <nav class="nav-tabs" id="navTabs">
+                <button class="nav-tab active" data-tab="today">📖 今日课程</button>
+                <button class="nav-tab" data-tab="path">🗺️ 学习路径</button>
+                <button class="nav-tab" data-tab="favorites">⭐ 我的收藏</button>
+                <button class="nav-tab" data-tab="search">🔍 搜索</button>
+            </nav>
+            <div class="sidebar-progress" id="sidebarProgress">
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+                <span class="progress-text" id="progressText">加载中...</span>
+            </div>
+        </aside>
+
+        <!-- 主内容区 -->
+        <main class="main-content" id="mainContent">
+            <!-- 今日课程 -->
+            <section class="tab-content active" id="tab-today">
+                <div id="todayContent">
+                    <div class="loading">正在加载今日课程...</div>
+                </div>
+            </section>
+
+            <!-- 学习路径 -->
+            <section class="tab-content" id="tab-path">
+                <div id="pathContent">
+                    <div class="loading">正在加载学习路径...</div>
+                </div>
+            </section>
+
+            <!-- 收藏 -->
+            <section class="tab-content" id="tab-favorites">
+                <div id="favContent">
+                    <div class="loading">正在加载收藏...</div>
+                </div>
+            </section>
+
+            <!-- 搜索 -->
+            <section class="tab-content" id="tab-search">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="搜索原文、标题、出处...">
+                    <button id="searchBtn">搜索</button>
+                </div>
+                <div id="searchResults"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
